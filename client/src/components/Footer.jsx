@@ -11,6 +11,17 @@ export default function Footer() {
             <p className="text-white/70 text-[15px]">P.O. Box 6648, San Jose, CA 95150</p>
             <p className="text-white/70 text-[15px]">Tax ID: #94-2734503</p>
             <p className="text-white/50 text-[14px] mt-2">© 2026 San Jose Cursillo</p>
+            <p className="text-white/40 text-[13px] mt-1">
+              Engineered by{' '}
+              <a
+                href="https://abrockenborough.dev"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-white/70 underline underline-offset-2 transition-colors"
+              >
+                abrockenborough.dev
+              </a>
+            </p>
           </div>
 
           <nav aria-label="Footer links">
