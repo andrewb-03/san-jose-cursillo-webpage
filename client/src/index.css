@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer base {
+  *,
+  *::before,
+  *::after { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Source Sans 3', system-ui, sans-serif;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #1a1a1a;
+    background-color: #ffffff;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Lora', Georgia, serif;
+    line-height: 1.25;
+    color: #1a1a1a;
+    margin: 0;
+  }
+
+  a { text-decoration: none; }
+  img { max-width: 100%; display: block; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@layer utilities {
+  .fade-in    { animation: fadeIn 0.35s ease-out both; }
+  .slide-down { animation: slideDown 0.2s ease-out both; }
+}
